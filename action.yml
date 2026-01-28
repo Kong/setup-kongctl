@@ -1,0 +1,19 @@
+name: Setup kongctl
+description: Install kongctl from Kong
+runs:
+  using: node20
+  main: dist/index.js
+inputs:
+  kongctl-version:
+    description: The version of kongctl to install
+    required: false
+  token:
+    description: The GitHub token to use when fetching the latest version of kongctl
+    default: ${{ github.token }}
+    required: false
+  wrapper:
+    description: >-
+      Add a wrapper script to make stdout, stderr and errorcode available as
+      outputs
+    default: 'false'
+    required: false

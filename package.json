@@ -1,0 +1,30 @@
+{
+  "name": "setup-kongctl",
+  "version": "1.0.0",
+  "description": "Make kongctl available in your GitHub Actions workflows",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "npx @vercel/ncc build && npx convert-action"
+  },
+  "keywords": [
+    "kong",
+    "kongctl",
+    "github",
+    "actions"
+  ],
+  "author": "Kong",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@actions/core": "^1.3.0",
+    "@actions/github": "^5.1.1",
+    "@actions/tool-cache": "^1.6.1",
+    "actions-output-wrapper": "^4.1.4",
+    "semver": "^6.3.1"
+  },
+  "devDependencies": {
+    "jest": "^27.0.1",
+    "mocked-env": "^1.3.5",
+    "nock": "^13.2.9"
+  }
+}
