@@ -23,7 +23,7 @@ jobs:
       - run: kongctl version
 ```
 
-You can also specific a specific version to install with the `kongctl-version` input:
+You can also specify a specific version to install with the `kongctl-version` input:
 
 ```yaml
 - uses: kong/setup-kongctl@v1

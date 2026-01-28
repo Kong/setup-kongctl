@@ -72,7 +72,7 @@ function getPlatform(platform) {
     return "windows";
   }
 
-  if (process.platform === "darwin") {
+  if (platform === "darwin") {
     return "darwin";
   }
 
@@ -80,11 +80,11 @@ function getPlatform(platform) {
 }
 
 function getArch(arch) {
-  if (process.arch === "x64") {
+  if (arch === "x64") {
     return "amd64";
   }
 
-  return process.arch;
+  return arch;
 }
 
 if (require.main === module) {
